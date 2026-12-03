@@ -1,30 +1,90 @@
-# 🎬 Netflix Content Strategy & Trends Dashboard
 
-Interaktywny dashboard analityczny stworzony w **Tableau Public**, przeznaczony do analizy strategii treści oraz trendów na platformie Netflix. Projekt wizualizuje podział katalogu na filmy i seriale, ich dystrybucję geograficzną oraz dynamikę dodawania nowych produkcji w czasie.
+# Netflix Content Strategy & Trends Dashboard
 
----
+## Project Overview
 
-### 🔗 Interaktywny Dashboard
-Kliknij poniższy obrazek, aby otworzyć i przeanalizować pełną, interaktywną wersję w **Tableau Public**:
+An interactive Tableau dashboard designed to analyze
+the Netflix content catalog, including movies, TV shows,
+geographic distribution and content addition trends.
 
-[![Podgląd Dashboardu](dashboard-preview.png)](https://public.tableau.com/app/profile/daniel.opiela/viz/DashboardNumer1_17832583092340/NETFLIX)
+This educational project was developed as part of
+the Mate Academy Data Analytics program.
 
-> **Link bezpośredni:** [Netflix Content Strategy on Tableau Public](https://public.tableau.com/app/profile/daniel.opiela/viz/DashboardNumer1_17832583092340/NETFLIX)
+## Business Objectives
 
----
+- Analyze the distribution of movies and TV shows.
+- Explore the geographic distribution of content.
+- Identify content addition trends over time.
+- Compare content by genre and release year.
 
-### 📊 Kluczowe Wskaźniki i Analizy
+## Dashboard Preview
 
-* **Podział według typu (Type):**
-  * **Movie (Filmy):** `70%` (5 120 pozycji)
-  * **TV Show (Seriale):** `30%` (2 660 pozycji)
-* **Geografia treści (Country):** Mapa interaktywna pokazująca globalny rozkład produkcji z podziałem na kraje pochodzenia.
-* **Dynamika dodawania treści (Dynamic & Date % Of Total):** 
-  * Analiza liczby dodawanych tytułów w rozbiciu na gatunki (np. Comedies, Drama) i miesiące (`date_added`).
-  * Trend udziału procentowego treści w latach 2009–2021.
+![Netflix Dashboard](NETFLIX.png)
 
----
+[View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/daniel.opiela/viz/DashboardNumer1_17832583092340/NETFLIX)
 
-### 🛠️ Użyte Narzędzia
-* **Tableau Public** – wizualizacja danych, tworzenie map i interaktywnych wykresów
-* **Git & GitHub** – dokumentacja oraz prezentacja projektu w portfolio
+## Key Performance Indicators (KPIs)
+
+| Metric | Value |
+|---|---:|
+| Total Titles | 8,780 |
+| Movies | 6,120 |
+| TV Shows | 2,660 |
+| Movie Share | 69.7% |
+| TV Show Share | 30.3% |
+
+## Key Business Insights
+
+- Movies represent approximately 70% of the
+  analyzed content catalog.
+- Among the displayed release years, 2018 recorded
+  the highest number of titles, with 1,144 titles.
+- Content additions increased substantially
+  from around 2015 to 2019.
+- Content distribution varies across countries.
+- Monthly additions of comedies and dramas
+  fluctuate over time.
+
+## Business Recommendations
+
+- Investigate changes in the content mix over time.
+- Explore differences in content distribution
+  across countries.
+- Compare genre availability with audience demand.
+
+Additional audience, cost and revenue data would
+be required to evaluate content profitability
+and customer preferences.
+
+## Dashboard Features
+
+- Movie and TV show distribution analysis
+- Geographic content visualization
+- Content addition trend analysis
+- Genre comparison
+- Release year analysis
+- Percentage-of-total visualization
+
+## Tools and Technologies
+
+- Tableau Public
+- Data Visualization
+- Business Intelligence
+- Content Analytics
+- GitHub
+
+## Skills Demonstrated
+
+- Exploratory data analysis
+- Trend analysis
+- Geographic data visualization
+- Percentage-of-total interpretation
+- Dashboard development
+- Project documentation
+
+## Project Status
+
+Completed educational project - Mate Academy.
+
+The dashboard represents a historical dataset
+and does not reflect the current Netflix catalog.
